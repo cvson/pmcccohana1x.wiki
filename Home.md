@@ -7,6 +7,7 @@
 * FluxParameters.hh  : for flux parameter
 * ScaleParameters.hh  : for scale parameter
 * XsecParameters.hh   : for cross-section parameter
+
 [[/sample |/sample]]	: use to interface w/ samples to fit
 * baseTree.hh : To define selection, sample, basic plots; and define  GetEvents(std::vector<AnaSample*> ana_samples)
 * baseTreeDet.hh  : specific for detector systematic study, and generate response
@@ -21,8 +22,11 @@
 [[/xsecfit |/xsecfit]]
  
 [[/inputs |/inputs]]: contain response function for xsec and detector response
+
 [[/outputs |/outputs]]: to store outputs 
+
 [[/jobs |/jobs]]: script to submit jobs  
+
 [[Makefile | Makefile]]: use to compile  
 	
 
